@@ -2,6 +2,20 @@
 
 ### A Smart University Student Management & Academic Dashboard
 
+## 🌐 Live Demo
+
+🚀 **Live Website:** https://ustudent-dashboard-1.onrender.com
+
+| Component | URL |
+|---|---|
+| Live Application | https://ustudent-dashboard-1.onrender.com |
+| Local Frontend | http://localhost:5173 |
+| Local Backend | http://localhost:8080 |
+
+The application is deployed on Render and can be accessed through the live website link above.
+
+---
+
 UStudent Dashboard is a full-stack web application designed to simplify university student academic management through a modern, interactive, and user-friendly interface.
 
 The platform brings important academic information together in one place, helping students monitor their academic performance, track attendance, manage semester results, and access essential campus-related information.
