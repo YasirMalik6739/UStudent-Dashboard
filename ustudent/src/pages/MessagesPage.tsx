@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { z } from 'zod';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm } from 'react-hook-form';
-import { ArrowLeft, Inbox, Mail, MailCheck, MailPlus, Search, Send } from 'lucide-react';
+import { ArrowLeft, Inbox, Mail, MailCheck, MailPlus, Search, Send, Star } from 'lucide-react';
 import { format, parseISO } from 'date-fns';
 import { messageService } from '../services';
 import type { StudentMessage } from '../types';
