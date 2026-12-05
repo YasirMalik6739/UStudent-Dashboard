@@ -1,4 +1,7 @@
-const JAVA_API_URL = "http://localhost:8080/api/students";
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL || "https://ustudent-java-backend.onrender.com";
+
+export const JAVA_API_URL = `${API_BASE_URL}/api/students`;
 
 // Core Java Backend se students ka data laane ke liye
 export async function fetchStudentsFromJava() {
